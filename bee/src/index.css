@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom smooth scroll & focus styles */
+html {
+  scroll-behavior: smooth;
+}
+
+:focus-visible {
+  @apply outline-none ring-4 ring-primary-500/30;
+}
+
+/* Subtle honeycomb pattern for hero overlay (optional) */
+.hero-overlay {
+  background-image: url('/images/pattern-honeycomb-light.svg');
+  background-repeat: repeat;
+  opacity: 0.04;
+}
